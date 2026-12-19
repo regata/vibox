@@ -1,6 +1,6 @@
 # Vibox
 
-VSCode Dev Container sandbox for vibe coding. It mounts `~/.claude` and `~/.claude.json` from your host so you can keep your Claude settings.
+VS Code Dev Container sandbox for AI-assisted coding.
 
 ## Usage
 
@@ -19,8 +19,4 @@ VSCode Dev Container sandbox for vibe coding. It mounts `~/.claude` and `~/.clau
 
 4. Run `Reopen in Container` from Command Palette in VSCode.
 
-5. Launch Claude inside the dev container.
-
-    ```sh
-    claude
-    ```
+5. Launch your coding agent inside the dev container.

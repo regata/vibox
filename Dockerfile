@@ -15,8 +15,6 @@ RUN apt-get update && \
         sudo \
     && apt-get clean
 
-COPY --from=ghcr.io/astral-sh/uv:latest /uv /uvx /usr/local/bin/
-
 # setup user
 RUN groupadd -r $USER \
     && useradd -ms /bin/bash -g $USER -G sudo $USER

@@ -7,9 +7,8 @@
   "workspaceFolder": "/home/agent/vibox",
   "workspaceMount": "source=${localWorkspaceFolder},target=/home/agent/vibox,type=bind,consistency=cached",
   "mounts": [
-    "source=vibox,target=/home/agent/.codex,type=volume"
-    // "source=${localEnv:HOME}/.claude,target=/home/agent/.claude,type=bind",
-    // "source=${localEnv:HOME}/.claude.json,target=/home/agent/.claude.json,type=bind"
+    "source=vibox-codex,target=/home/agent/.codex,type=volume"
+    // "source=vibox-claude,target=/home/agent/.claude,type=volume"
   ],
   "runArgs": [
     "--rm",
@@ -25,7 +24,8 @@
       ],
       "settings": {
         "terminal.integrated.scrollback": 100000,
-        "editor.formatOnSave": true
+        "editor.formatOnSave": true,
+        "telemetry.telemetryLevel": "off"
       }
     }
   }
